@@ -368,7 +368,7 @@ Make sure the following software is installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/Suvathi24/ecommerce-backend.git
 ```
 
 ### 2. Navigate to the Project Directory
@@ -382,7 +382,7 @@ cd ecommerce
 Open MySQL and execute:
 
 ```sql
-CREATE DATABASE ecommerce_db;
+CREATE DATABASE ecommerce;
 ```
 
 ### 4. Configure Database Connection
